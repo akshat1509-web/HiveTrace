@@ -1,113 +1,276 @@
-# HiveTrace — Bio-Canopy Grid
 
-> **Forestry & Apiary Integrity System** | Built for SIH 2026 (Honeychain)
+# HiveTrace — Forestry & Apiary Integrity System
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-hivetrace.onrender.com-1E3F20?style=for-the-badge&logo=render&logoColor=white)](https://hivetrace.onrender.com)
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Abhishekh75%2FHiveTrace-E6A13D?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Abhishekh75/HiveTrace)
+### Protecting Pollinators. Verifying Provenance. Building Trust in Honey Supply Chains.
 
-HiveTrace is a decentralized agro-cryptographic provenance and hive telemetry platform designed to protect endemic bee colonies and verify honey purity from forest canopy to retail jar.
+[![Live Application](https://img.shields.io/badge/Live_Application-HiveTrace-16a34a?style=for-the-badge)](https://hivetrace.onrender.com/)
 
-![HiveTrace Emblem](assets/logo.svg)
+## Overview
 
----
+HiveTrace is a forestry and apiary integrity platform designed to support beehive monitoring, colony health assessment, inspection management, and honey provenance verification.
 
-## 🌐 Live Application
+Developed around the Honeychain concept, the platform explores how digital monitoring, structured inspection records, and product traceability can improve transparency across beekeeping and honey supply chains.
 
-Access the live deployed prototype on Render:
-👉 **[https://hivetrace.onrender.com](https://hivetrace.onrender.com)**
+HiveTrace brings together apiary management, biosecurity assessment, laboratory verification, and digital product passports through a centralized interface.
 
----
+## The Problem
 
-## 🍯 Key Features
+Beekeeping and honey supply chains face several challenges:
 
-- **Beehive Management Dashboard**:
-  - Live LoRaWAN telemetry monitoring for 142 active colonies across Sector B.
-  - Multi-sensor cards tracking hive weight deltas, brood core temperatures (35°C), acoustic pitch frequencies, and super saturation levels.
-  - Interactive status filtering (`All Colonies`, `Honey Flow`, `Brood Rearing`, `Attention Required`).
-  - Integrated field operations checklist with persistent state.
+- Limited visibility into hive health and colony conditions.
+- Difficulty maintaining consistent inspection records.
+- Challenges in identifying and documenting colony health risks.
+- Limited transparency in honey sourcing and batch provenance.
+- Difficulty connecting laboratory verification with product traceability.
 
-- **Cryptographic Hive Inspection Log**:
-  - Colony vitals and marked queen lineage evaluation.
-  - Interactive **10-frame brood occupancy picker**.
-  - Real-time super capacity slider linked to dynamic **radial SVG ripeness gauge**.
-  - Biosecurity pathogen screening (Varroa destructor load counter, Small Hive Beetle, Foulbrood).
-  - Hands-free voice dictation simulator and quick clinical observation tags.
-  - **Local Storage Mock API**: Offline draft caching & immutable cryptographic audit sealing (SHA-256 digest generation).
+HiveTrace explores a unified digital approach to improving monitoring, documentation, and accountability.
 
-- **Honey Traceability & Batch Verification**:
-  - Multi-batch switcher (`AT-2024-08`, `AT-2024-07`, `AT-2024-06`) with query lookup.
-  - 4-stage verified provenance timeline (Foraging, Cold-Centrifuge Extraction, NABL Lab Assay, Blockchain Seal).
-  - Melissopalynological pollen spectrum analysis (Wild Blackberry, Acacia, Clover).
-  - Official Certificate of Analysis with 6 bio-chemical indices (Diastase activity, HMF, C4 sugar IRMS test).
-  - Public Digital Product Passport with high-contrast QR code and simulated NFC smart cap tap.
+## Core Features
 
-- **Master Apiarist Profile & Operational Controls**:
-  - Field ranger credentials and ISO 17025 certification overview.
-  - State-managed toggle switches for telemetry cloud sync, offline draft autosave, biosecurity enforcement, and weather alerts.
-  - Local database export (JSON) and backup tools.
+### 1. Apiary Management Dashboard
 
-- **Authentication Gateway**:
-  - Dual-role authentication switcher (Apiarist / Field Ranger vs. Auditor / Lab Partner).
-  - Direct public traceability lookup without login.
+A centralized dashboard for viewing hive information and colony-related indicators.
 
----
+Features include:
 
-## 🛠️ Architecture & Tech Stack
+- Hive overview and status indicators.
+- Colony health metrics.
+- Hive filtering and management.
+- Operational dashboard visualizations.
 
-- **Frontend**: Vanilla HTML5, Vanilla JavaScript (ES6+ Modules), Vanilla CSS3 (Custom Properties & Design Tokens).
-- **Design System**: Tailored HSL palette extracted from Stitch MCP design mockups (`#845400`, `#1E3F20`, `#FAF6F0`, `#C52020`).
-- **Typography**: Google Fonts (*Epilogue*, *Manrope*, *JetBrains Mono*), Material Symbols Outlined.
-- **State Management**: Reactive in-browser store with event emitter system backed by `localStorage`.
-- **Routing**: Single Page Application (SPA) hash router with enter animations and auth guards.
-- **Hosting / Deployment**: Render Static Site (Auto-deployed from `main` branch).
+### 2. Digital Hive Inspection
 
----
+A structured inspection interface for recording hive conditions.
 
-## 🚀 Local Development & Setup
+Inspection parameters include:
 
-No build tools or heavy package installations required. Simply serve with any HTTP server:
+- Brood occupancy.
+- Queen lineage and assessment.
+- Super capacity.
+- Colony condition.
+- Inspection notes and observations.
 
-### Using Python:
-```bash
-python -m http.server 8080
+### 3. Biosecurity Assessment
+
+A dedicated interface for documenting potential hive health threats.
+
+The assessment categories include:
+
+- Varroa mite infestation.
+- Small Hive Beetle.
+- Foulbrood.
+- Other biosecurity observations.
+
+### 4. Inspection Records
+
+The platform provides inspection-related workflows for:
+
+- Creating inspection records.
+- Saving inspection drafts.
+- Reviewing recorded information.
+- Maintaining browser-side inspection data.
+
+### 5. Honey Batch Traceability
+
+A traceability interface designed to connect honey batches with their associated provenance information.
+
+Features include:
+
+- Honey batch selection.
+- Batch information.
+- Provenance timeline.
+- Product verification interface.
+
+### 6. Laboratory Verification
+
+A laboratory-oriented interface for presenting honey analysis and biochemical verification information.
+
+The displayed information is part of the application's demonstration data.
+
+### 7. Digital Product Passport
+
+A product passport interface designed to represent product-level traceability.
+
+The interface demonstrates:
+
+- Product information.
+- Batch identification.
+- QR-based verification workflows.
+- NFC-related demonstration interface.
+
+### 8. Role-Based Interfaces
+
+HiveTrace provides separate interface experiences for:
+
+- Apiarist / Field Ranger.
+- Auditor / Lab Partner.
+
+These interfaces demonstrate role-specific navigation and workflows.
+
+### 9. Settings and Data Management
+
+Additional application functionality includes:
+
+- User settings.
+- Operational preferences.
+- Interface controls.
+- Local data persistence.
+- JSON data backup.
+
+## How HiveTrace Works
+
+The platform represents an apiary-to-product traceability lifecycle.
+
+1. **Hive Registration:** Hive information is represented within the apiary dashboard.
+2. **Colony Inspection:** Beekeepers record hive conditions and colony observations.
+3. **Biosecurity Assessment:** Potential pests and health risks are documented.
+4. **Inspection Records:** Inspection information is maintained for review.
+5. **Honey Batch Tracking:** Honey batches are associated with provenance information.
+6. **Laboratory Verification:** Analysis information is presented through the laboratory interface.
+7. **Product Passport:** Product-level information is made accessible through the digital passport interface.
+
+## System Workflow
+
+```mermaid
+flowchart TD
+    A[Apiary Management] --> B[Hive Inspection]
+    B --> C[Colony Health Assessment]
+    C --> D[Biosecurity Screening]
+    D --> E[Inspection Records]
+    E --> F[Honey Batch Tracking]
+    F --> G[Laboratory Verification]
+    G --> H[Digital Product Passport]
+    H --> I[Product Provenance Verification]
 ```
-Open [http://localhost:8080](http://localhost:8080) in your browser.
 
-### Using Node.js:
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive interface |
+| JavaScript ES6 | Application logic |
+| JavaScript Modules | Modular application architecture |
+| LocalStorage | Browser-side state persistence |
+| SHA-256 | Cryptographic verification concept |
+| Hash-Based Routing | Single-page application navigation |
+| Render | Static website hosting |
+
+## Project Structure
+
+```text
+HiveTrace/
+│
+├── assets/
+│   └── logo.svg
+│
+├── js/
+│   ├── components/
+│   │   ├── header.js
+│   │   └── toast.js
+│   │
+│   ├── pages/
+│   │   ├── dashboard.js
+│   │   ├── inspection.js
+│   │   ├── login.js
+│   │   ├── settings.js
+│   │   └── traceability.js
+│   │
+│   ├── app.js
+│   ├── router.js
+│   └── store.js
+│
+├── .gitignore
+├── LICENSE
+├── README.md
+├── index.html
+├── package.json
+├── render.yaml
+└── styles.css
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/akshat1509-web/HiveTrace.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd HiveTrace
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+If the project does not define a development script, run it using a local static server:
+
 ```bash
 npx serve .
 ```
 
----
+Open the local URL displayed by the server.
 
-## 📁 Repository Structure
+## Deployment
 
-```
-├── assets/
-│   └── logo.svg                 # Vector brand emblem (Hexagon shield & heraldic bee)
-├── js/
-│   ├── components/
-│   │   ├── header.js            # Sticky navigation & search bar
-│   │   └── toast.js             # Toast notification system
-│   ├── pages/
-│   │   ├── dashboard.js         # Telemetry command center
-│   │   ├── inspection.js        # Multi-section inspection audit form
-│   │   ├── login.js             # Auth gateway & role switcher
-│   │   ├── settings.js          # Profile & toggle switches
-│   │   └── traceability.js      # Provenance ledger & lab certificates
-│   ├── app.js                   # Application bootstrap
-│   ├── router.js                # Hash SPA router
-│   └── store.js                 # Reactive localStorage state store
-├── index.html                   # HTML entrypoint
-├── styles.css                   # HiveTrace design system stylesheet
-├── render.yaml                  # Render deployment blueprint
-├── package.json                 # Node package configuration
-├── .gitignore                   # Ignored files
-└── README.md                    # Project documentation
-```
+The project includes a Render configuration for static-site deployment.
 
----
+The application can be hosted as a static website because its current implementation uses browser-side JavaScript and does not require a dedicated backend server.
 
-## 📜 License
+## Implementation Notes
 
-Created for Smart India Hackathon (SIH 2026) — Honeychain Prototype.
+HiveTrace currently provides an interactive frontend demonstration of an apiary monitoring and honey traceability platform.
+
+Important implementation details:
+
+- Hive and honey records use predefined demonstration data.
+- Application state and inspection records are maintained using browser LocalStorage.
+- The login and role-based interfaces are frontend demonstrations, not production authentication.
+- The inspection hash field currently uses a generated placeholder rather than a verified SHA-256 digest.
+- QR and NFC-related workflows are presented as demonstrations.
+- No production blockchain backend, live LoRaWAN gateway, or laboratory integration is included in the supplied source.
+
+The platform should therefore be understood as an interactive prototype rather than a production-connected apiary monitoring or blockchain traceability system.
+
+## Project Vision
+
+HiveTrace explores how technology can improve the relationship between biodiversity protection, responsible beekeeping, and transparent honey supply chains.
+
+By connecting hive inspections, biosecurity records, laboratory information, and product provenance, the project aims to demonstrate a more accountable digital ecosystem for apiculture.
+
+## Live Application
+
+**[HiveTrace — Open Application](https://hivetrace.onrender.com/)**
+## Project Team
+
+HiveTrace was developed as a collaborative group project focused on improving apiary management, biodiversity protection, and honey supply-chain transparency.
+
+## Copyright
+
+Copyright © 2026 Akshat Kumar Taank. All rights reserved for my original contributions.
+
+No permission is granted to copy, modify, redistribute, or commercially use my original contributions without prior written consent.
+
+Original project materials and contributions from other team members remain subject to their respective ownership rights and applicable licenses.
+
+## License
+
+The original project includes an MIT License. Its terms continue to apply to the material covered by that license.
